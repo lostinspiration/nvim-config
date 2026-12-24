@@ -242,7 +242,6 @@ local specs = {
   },
   {
     src = 'https://github.com/mason-org/mason.nvim',
-    version = 'v2.0.1',
     data = {
       config = function()
         require('mason').setup({
